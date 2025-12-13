@@ -171,11 +171,13 @@ p{
 
 
 .container3{
-    max-height: 550px;
+    height: 450px;
     background-color: #E5E7EB;
     width: 100%;
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
     
 }
 
